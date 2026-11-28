@@ -10,6 +10,8 @@ I've been running honeypots for over 12 years now. Back in July 2014 I was worki
 
 I've always wanted to make the honeypots more interactive. Regex and pattern matching work fine for commands I know about. Once someone types a command I haven't written a response for, I'd still like the decoy to give them a sensible answer and see what they do next. That's the part I'm using a small model for in threat.gg, my project for running honeypots on your own servers.
 
+My first notes on AI replies for threat.gg mention Splunk’s DECEIVE, an SSH honeypot that used an LLM to answer commands. Sai Kiran Reddy Junnuthula and Vibhutesh Kumar Singh tried several models behind it. In one of their tests, they gave `ls` a made-up flag and got an apology back. I’d expect a Linux shell to tell me which option it didn’t recognize. [Splunk’s DECEIVE write-up](https://www.splunk.com/en_us/blog/security/deceive-ai-honeypot-concept.html) · [Junnuthula and Singh’s paper](https://doi.org/10.1109/SMART66937.2025.11389636)
+
 Over two months this summer I got 54,613 GPU checks across 24,038 SSH sessions. You could follow a client from checking the kernel and CPU to looking for a graphics card. Even when the IP changed I could group some of those sessions by their SSH client banner. Whether they wanted to mine on the box or run inference is harder to tell. [Summer SSH campaign report](https://threat.gg/blog/ssh-threat-actors-may-july-2026)
 
 ## What the honeypots record {#what-i-get-out-of-answering}
