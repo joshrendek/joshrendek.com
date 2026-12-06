@@ -1,5 +1,6 @@
 ---
-title: "Training a small model for my honeypots"
+title: "Repurposing Qwen for my honeypots"
+url: /2026/11/training-a-small-model-for-my-honeypots/
 date: 2026-11-25T16:00:00-05:00
 categories: [machine-learning]
 description: "What the SSH and database sessions on threat.gg tell me about scanners, and what happened when I trained a small model to keep those conversations going."
